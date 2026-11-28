@@ -1,0 +1,1507 @@
+{
+  "country_colors": {
+    "Palestine": "#b22222",
+    "Australia": "#0a5c38",
+    "Myanmar": "#d4a017",
+    "Taiwan": "#005a8c",
+    "Afghanistan": "#5c4a2d",
+    "Albania": "#c41e3a",
+    "United States": "#1f4788",
+    "Russia": "#a00000",
+    "Libya": "#007a3d",
+    "United Kingdom": "#003399",
+    "Chess": "#333333",
+    "India": "#ff9933",
+    "Falkland Islands": "#006600",
+    "United States (WWE)": "#c9a227",
+    "Spain": "#c60b1e",
+    "Greece": "#0d5eaf",
+    "Germany": "#ffce00",
+    "France": "#0055a4",
+    "Iran": "#239f40",
+    "Yemen": "#ce1126",
+    "Ireland": "#169b62",
+    "China": "#de2910",
+    "Italy": "#008c45",
+    "New Zealand": "#000000"
+  },
+  "edition": {
+    "date": "2026-11-28",
+    "day": "Saturday",
+    "date_line": "Saturday 28 November 2026",
+    "story_count": 35,
+    "region_count": 7,
+    "features": 3,
+    "grid": 10,
+    "briefs": 22,
+    "regions": {
+      "Europe": 10,
+      "Asia": 13,
+      "Middle East": 4,
+      "Africa": 1,
+      "North America": 2,
+      "Oceania": 4,
+      "South America": 1
+    },
+    "pins": 13
+  },
+  "numbers_strip": [
+    [
+      "30",
+      "killed in Myanmar"
+    ],
+    [
+      "10 + 110",
+      "Afghan blast toll"
+    ],
+    [
+      "49",
+      "Victoria seats"
+    ],
+    [
+      "2-2",
+      "Geneva, game 4"
+    ],
+    [
+      "6.7",
+      "Kamchatka"
+    ],
+    [
+      "7.43m",
+      "Taiwan yes votes"
+    ]
+  ],
+  "utc_stamps": [
+    [
+      "00:00",
+      "Taiwan polls open"
+    ],
+    [
+      "05:00",
+      "Stumps, India 116-6"
+    ],
+    [
+      "07:00",
+      "Victoria polls close"
+    ],
+    [
+      "10:00",
+      "Coalition passes 45"
+    ],
+    [
+      "14:00",
+      "Game 4, Geneva"
+    ],
+    [
+      "15:00",
+      "Premier League"
+    ]
+  ],
+  "stories": [
+    {
+      "n": 1,
+      "tier": "feature",
+      "panel": "GAZA",
+      "headline": "Strike on Gaza City clinic kills two aid workers",
+      "summary": [
+        "A strike outside a medical clinic in Gaza City run by Medecins Sans Frontieres killed two of the charity's staff, the charity said.",
+        "The Israeli military said it had targeted Hamas militants.",
+        "The World Health Organization condemned the strike."
+      ],
+      "utc": "23:45",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "The clinic was in Gaza City",
+        "Two staff members were killed",
+        "The clinic was run by Medecins Sans Frontieres",
+        "The Israeli military said it had targeted Hamas militants",
+        "The WHO condemned the strike"
+      ],
+      "outlets": [
+        "BBC",
+        "Reuters",
+        "The Guardian"
+      ],
+      "urls": [
+        "https://www.bbc.com/news/articles/c9wlv6e4gyqo",
+        "https://www.reuters.com/world/middle-east/two-medecins-sans-frontieres-staff-killed-strike-outside-gaza-clinic-2025-11-28/",
+        "https://www.theguardian.com/world/live/2025/nov/28/gaza-israel-middle-east-updates-news"
+      ],
+      "numbers": {
+        "killed": 2
+      },
+      "pin": [
+        34.5,
+        31.5
+      ],
+      "region": "Middle East",
+      "scene": "clinic",
+      "slug": "gaza-clinic-strike",
+      "context": "Attacks on medical facilities and staff have been a recurring thread of the war. The WHO speaks whenever health workers are killed.",
+      "desk_notes": "Two staff dead, confirmed by the charity and three outlets. The targeting claim is carried as a claim, not a verified fact.",
+      "watch_next": "Whether MSF suspends operations in Gaza City; whether the military releases evidence for its targeting claim.",
+      "city": "Gaza City",
+      "country": "Palestine"
+    },
+    {
+      "n": 2,
+      "tier": "feature",
+      "panel": "VICTORIA",
+      "headline": "Labor out in Victoria after 12 years",
+      "summary": [
+        "Victoria's Labor government fell in Saturday's state election, ending 12 years in power.",
+        "The Liberal-National coalition passed the 45 seats needed to govern, and leads in at least 49.",
+        "Jess Wilson is set to become premier; Labor leader Ben Carroll lost his seat and conceded."
+      ],
+      "utc": "07:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Labor had held 56 of 88 seats and had governed since 2014",
+        "The coalition passed 45 seats and led in at least 49",
+        "Labor led in only about a dozen seats",
+        "Jess Wilson is set to become premier",
+        "Ben Carroll, premier for 123 days, lost his own seat and conceded",
+        "Labor's primary vote fell to about 18%, down roughly 19 points",
+        "One Nation took about 21% of the primary vote, second behind the coalition",
+        "The Greens took about 15%"
+      ],
+      "outlets": [
+        "ABC News",
+        "Reuters",
+        "Australian Associated Press",
+        "The Guardian Australia",
+        "The Australian"
+      ],
+      "urls": [
+        "https://www.abc.net.au/news/2025-11-28/victorian-election-live-blog",
+        "https://www.reuters.com/world/asia-pacific/australias-victoria-state-elects-conservative-government-after-labor-12-years-2025-11-28/",
+        "https://www.theguardian.com/australia-news/live/2025/nov/29/victorian-election-2025-live-results"
+      ],
+      "numbers": {
+        "seats_needed": 45,
+        "coalition_leads": 49,
+        "labor_leads": 12,
+        "labor_primary": 18,
+        "one_nation_primary": 21,
+        "greens_primary": 15
+      },
+      "pin": [
+        144.6,
+        -37.6
+      ],
+      "region": "Oceania",
+      "scene": "ballot",
+      "slug": "victoria-election",
+      "context": "The largest swing in the state's recent history. Labor's vote collapsed; One Nation became the second party on primary votes; the Greens took seats Labor had held for half a century.",
+      "desk_notes": "Figures are leads, not final declarations, and the dossier says so. The Kalkallo projection is a separate brief because it is a projection, not a result.",
+      "watch_next": "The final seat count; the upper house result; whether the coalition can repeal Treaty legislation without an upper-house majority.",
+      "city": "Melbourne",
+      "country": "Australia"
+    },
+    {
+      "n": 3,
+      "tier": "feature",
+      "panel": "MYANMAR",
+      "headline": "At least 30 killed in Myanmar school strike",
+      "summary": [
+        "At least 30 people were killed, including an infant and schoolchildren, when a strike hit a school in Myanmar's Magway region, witnesses and the opposition said.",
+        "They blamed the air force; the military government did not immediately respond."
+      ],
+      "utc": "09:30",
+      "certainty": "REPORTED",
+      "facts": [
+        "At least 30 people were killed",
+        "The dead include an infant and schoolchildren",
+        "The strike hit a school in Magway region",
+        "Witnesses and the opposition blamed the air force",
+        "The military government did not immediately respond"
+      ],
+      "outlets": [
+        "AP News",
+        "Reuters",
+        "The Irrawaddy"
+      ],
+      "urls": [
+        "https://apnews.com/article/myanmar-school-airstrike-children-killed-9c9a7a5f9d2a",
+        "https://www.reuters.com/world/asia-pacific/airstrike-myanmar-school-kills-30-including-children-witnesses-opposition-say-2025-11-28/",
+        "https://www.irrawaddy.com/news/burma/airstrike-kills-dozens-in-myanmar-school.html"
+      ],
+      "numbers": {
+        "killed": 30
+      },
+      "pin": [
+        94.8,
+        20.8
+      ],
+      "region": "Asia",
+      "scene": "school",
+      "slug": "myanmar-school-strike",
+      "context": "Strikes on schools have become a recurring feature of the civil war. The toll is a minimum reported by witnesses and the opposition, not an independently confirmed count.",
+      "desk_notes": "REPORTED, not CONFIRMED: no independent confirmation was published on the day, and the military government did not respond.",
+      "watch_next": "Whether the military government responds; whether the toll rises as the area is reached.",
+      "city": "Magway",
+      "country": "Myanmar"
+    },
+    {
+      "n": 4,
+      "tier": "grid",
+      "panel": "TAIWAN",
+      "headline": "Taiwan votes in local polls and nuclear referendum",
+      "summary": [
+        "Taiwan held local elections across all 22 cities and counties on Saturday, with polls closing at 16:00 local time.",
+        "A referendum on nuclear energy passed with 7,434,677 votes in favour."
+      ],
+      "utc": "00:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Taiwan held local elections across all 22 cities and counties",
+        "Polls opened at 08:00 and closed at 16:00 local time",
+        "11,051 local officials were elected",
+        "Every mayoral race was decided by late evening",
+        "The KMT won 11 mayoralties, the DPP 10, an independent 1",
+        "The DPP's vote share, about 39%, was ahead of the KMT's 37%",
+        "The referendum on nuclear energy passed with 7,434,677 yes votes against 4,557,768 no",
+        "The referendum cleared both legal thresholds"
+      ],
+      "outlets": [
+        "Focus Taiwan",
+        "Central News Agency",
+        "Reuters",
+        "Associated Press",
+        "The Diplomat"
+      ],
+      "urls": [
+        "https://focustaiwan.tw/politics/202511280006",
+        "https://www.reuters.com/world/asia-pacific/taiwan-local-elections-referendum-2025-11-28/",
+        "https://apnews.com/article/taiwan-elections-referendum-nuclear-energy"
+      ],
+      "numbers": {
+        "yes_votes": 7434677,
+        "no_votes": 4557768,
+        "officials": 11051,
+        "kmt_mayors": 11,
+        "dpp_mayors": 10,
+        "dpp_share": 39,
+        "kmt_share": 37
+      },
+      "pin": [
+        121.0,
+        25.0
+      ],
+      "region": "Asia",
+      "scene": "ballot",
+      "slug": "taiwan-elections",
+      "context": "Local elections are fought on housing and affordability, not foreign policy, but the result is read as a verdict on the ruling party halfway through its term. The referendum result is the sharper verdict: voters backed a policy the ruling party had opposed.",
+      "desk_notes": "The mayoral counts were decided by late evening; council counts were still settling when the edition closed.",
+      "watch_next": "The 2028 presidential and legislative elections; whether the government implements the referendum result.",
+      "city": "Taipei",
+      "country": "Taiwan"
+    },
+    {
+      "n": 5,
+      "tier": "grid",
+      "panel": "AFGHANISTAN",
+      "headline": "Blast beside Afghan school kills ten",
+      "summary": [
+        "An explosion beside a school in eastern Afghanistan killed at least 10 people and wounded more than 110, local officials said.",
+        "The blast appeared to come from a mining explosives depot next to the school."
+      ],
+      "utc": "06:30",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "The blast hit a school in eastern Afghanistan",
+        "At least 10 people were killed and more than 110 wounded",
+        "The dead were pupils",
+        "Local officials said the blast appeared to originate in a neighbouring depot for mining explosives",
+        "The interior ministry spokesman blamed carelessness at the depot"
+      ],
+      "outlets": [
+        "AP News",
+        "NPR",
+        "BBC News",
+        "Reuters"
+      ],
+      "urls": [
+        "https://apnews.com/article/afghanistan-school-blast-explosion",
+        "https://www.npr.org/2025/11/28/nx-s1-5630000/afghanistan-school-blast",
+        "https://www.bbc.com/news/articles/afghanistan-school-blast",
+        "https://www.reuters.com/world/asia-pacific/afghanistan-school-blast"
+      ],
+      "numbers": {
+        "killed": 10,
+        "wounded": 110
+      },
+      "pin": [
+        69.1,
+        34.5
+      ],
+      "region": "Asia",
+      "scene": "school",
+      "slug": "afghanistan-school-blast",
+      "context": "Explosives stores beside civilian buildings are a known hazard in Afghanistan. The ministry's own spokesman blamed carelessness, which makes this a story about regulation as much as about the blast.",
+      "desk_notes": "Four outlets agree on the toll and the cause. The desk labels the story CONFIRMED.",
+      "watch_next": "Hospital toll updates; any inquiry into the depot's licensing.",
+      "city": "Kabul",
+      "country": "Afghanistan"
+    },
+    {
+      "n": 6,
+      "tier": "grid",
+      "panel": "ALBANIA",
+      "headline": "Tirana protest turns violent",
+      "summary": [
+        "A student-led protest in Tirana turned violent on Saturday, Albania's Independence Day.",
+        "Police used tear gas and water cannon against demonstrators demanding the resignation of Prime Minister Edi Rama."
+      ],
+      "utc": "11:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "The protest took place in Tirana on Saturday 28 November, Albania's Independence Day",
+        "Students called the protest",
+        "Demonstrators demanded the resignation of Prime Minister Edi Rama",
+        "Police used tear gas and water cannon",
+        "The protest turned violent during the march"
+      ],
+      "outlets": [
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/europe/albania-protest-tirana-2025-11-28/"
+      ],
+      "numbers": {},
+      "pin": [
+        19.8,
+        41.3
+      ],
+      "region": "Europe",
+      "scene": "protest",
+      "slug": "albania-protest",
+      "context": "Independence Day is a natural occasion for a protest: a national holiday, a crowd already gathered, and a student movement with a grievance against the government.",
+      "desk_notes": "REPORTED on a single wire. No casualty or arrest figures were published on the day.",
+      "watch_next": "Arrest and injury figures; whether the students call a second day of action.",
+      "city": "Tirana",
+      "country": "Albania"
+    },
+    {
+      "n": 7,
+      "tier": "grid",
+      "panel": "UNITED STATES",
+      "headline": "Biggest US bank failure in two years",
+      "summary": [
+        "Regulators shut United Fidelity Bank of Indiana on Friday, and First Citizens Bank agreed to take over its deposits.",
+        "The failure is estimated to cost the deposit insurance fund 1.83 billion dollars."
+      ],
+      "utc": "13:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Regulators closed United Fidelity Bank on Friday 27 November",
+        "First Citizens Bank agreed to take over the bank's deposits",
+        "The failure is estimated to cost the FDIC 1.83 billion dollars",
+        "It is the largest US bank failure since April 2024, more than two years",
+        "Depositors keep their funds under the takeover"
+      ],
+      "outlets": [
+        "Reuters",
+        "Fox Business"
+      ],
+      "urls": [
+        "https://www.reuters.com/business/finance/us-bank-failure-united-fidelity-2025-11-28/",
+        "https://www.foxbusiness.com/markets/regulators-close-indiana-bank"
+      ],
+      "numbers": {
+        "fdic_cost_billion": 1.83,
+        "years_since_last": 2
+      },
+      "pin": [
+        -86.0,
+        39.7
+      ],
+      "region": "North America",
+      "scene": "bank",
+      "slug": "us-bank-failure",
+      "context": "A 1.83 billion dollar cost for a single regional lender is large, and it comes in a year when regional banks have been under strain.",
+      "desk_notes": "Two outlets agree on the figures. The desk counts the story on the reporting date, Saturday, though the closure was announced on Friday.",
+      "watch_next": "Whether depositors report disruption; the FDIC's final cost figure.",
+      "city": "Indianapolis",
+      "country": "United States"
+    },
+    {
+      "n": 8,
+      "tier": "grid",
+      "panel": "RUSSIA",
+      "headline": "6.7 quake shakes Russia's far east",
+      "summary": [
+        "A magnitude 6.7 earthquake struck the Kamchatka Peninsula in Russia's far east on Saturday, near the town of Yelizovo.",
+        "No immediate damage was reported."
+      ],
+      "utc": "02:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "A magnitude 6.7 earthquake struck the Kamchatka Peninsula",
+        "The epicentre lay near Yelizovo",
+        "No immediate damage was reported",
+        "The report was carried on Saturday"
+      ],
+      "outlets": [
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/europe/earthquake-kamchatka-2025-11-28/"
+      ],
+      "numbers": {
+        "magnitude": 6.7
+      },
+      "pin": [
+        158.6,
+        53.0
+      ],
+      "region": "Asia",
+      "scene": "quake",
+      "slug": "kamchatka-quake",
+      "context": "Kamchatka is one of the most seismically active places on earth: a volcanic peninsula on the Pacific Ring of Fire, sparsely settled, where a magnitude 6.7 quake can pass with no damage at all.",
+      "desk_notes": "REPORTED on a single wire. No time and no toll were published, and the page gives neither.",
+      "watch_next": "Aftershock readings; any damage reports from remote settlements.",
+      "city": "Yelizovo",
+      "country": "Russia"
+    },
+    {
+      "n": 9,
+      "tier": "grid",
+      "panel": "LIBYA",
+      "headline": "Kyiv: we sank Russian warship off Libya",
+      "summary": [
+        "Ukraine's president said the sinking of a Russian warship at a Libyan naval base was carried out without prior coordination with European allies.",
+        "He confirmed the point in a phone call with Italy's prime minister."
+      ],
+      "utc": "12:30",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Ukraine says its naval drones sank the Russian warship Merkury at a naval base in Benghazi",
+        "Ukraine also says it hit a Russian cargo vessel off Libya's coast",
+        "President Zelenskiy said the operation was not coordinated with European allies",
+        "He confirmed this in a phone call with Italy's prime minister",
+        "The sinking was first claimed by Kyiv earlier in the month"
+      ],
+      "outlets": [
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/europe/ukraine-sank-russian-warship-libya-zelenskiy-2025-11-28/"
+      ],
+      "numbers": {
+        "warships_sunk": 1,
+        "cargo_vessels_hit": 1
+      },
+      "pin": [
+        20.0,
+        32.1
+      ],
+      "region": "Middle East",
+      "scene": "ship",
+      "slug": "libya-warship",
+      "context": "The operation, if it happened as Kyiv describes, extends the war at sea far beyond the Black Sea. The diplomatic point is the sharper one: allies were not consulted.",
+      "desk_notes": "OFFICIAL: the president's statement is on the record. No outlet independently confirmed the sinking on the day.",
+      "watch_next": "Whether Moscow acknowledges the loss; whether allies press Kyiv on coordination.",
+      "city": "Benghazi",
+      "country": "Libya"
+    },
+    {
+      "n": 10,
+      "tier": "grid",
+      "panel": "ENGLAND",
+      "headline": "Brentford rout United 4-0 at Old Trafford",
+      "summary": [
+        "Brentford beat Manchester United 4-0 at Old Trafford on Saturday, on the home debut of new United manager Mauricio Pochettino.",
+        "United sit 19th with one win from 12 games."
+      ],
+      "utc": "15:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Brentford beat Manchester United 4-0 at Old Trafford",
+        "Callum Wilson scored twice in the first half",
+        "Kristoffer Ajer scored in the 82nd minute; Kevin Schade scored in injury time",
+        "It was Pochettino's home debut as United manager",
+        "United are 19th with one win from 12 games",
+        "Brentford's first win at Old Trafford since 1937; they climbed to fifth",
+        "Leeds beat Coventry 3-0; Ipswich drew 2-2 with Aston Villa"
+      ],
+      "outlets": [
+        "Reuters",
+        "BBC Sport",
+        "Premier League"
+      ],
+      "urls": [
+        "https://www.reuters.com/sports/soccer/brentford-beat-manchester-united-4-0-2025-11-28/",
+        "https://www.bbc.com/sport/football/live/manchester-united-brentford",
+        "https://www.premierleague.com/matchweek/11234"
+      ],
+      "numbers": {
+        "score": "4-0",
+        "wilson_goals": 2,
+        "united_position": 19,
+        "united_wins": 1,
+        "united_games": 12,
+        "brentford_position": 5,
+        "last_win_year": 1937
+      },
+      "pin": [
+        -3.0,
+        54.8
+      ],
+      "region": "Europe",
+      "scene": "stadium",
+      "slug": "premier-league-saturday",
+      "context": "United's season had already been poor, and Pochettino's appointment was supposed to steady it. A 4-0 defeat at home on his debut is a crisis, not a scoreline.",
+      "desk_notes": "Three outlets agree on every score. The desk labels the story CONFIRMED.",
+      "watch_next": "Sunday's games: whether United drop to last if Crystal Palace beat Hull City.",
+      "city": "Manchester",
+      "country": "United Kingdom"
+    },
+    {
+      "n": 11,
+      "tier": "grid",
+      "panel": "CHESS",
+      "headline": "Fourth straight draw, Gukesh-Sindarov 2-2",
+      "summary": [
+        "Game four of the world chess championship in Geneva ended in a draw after 34 moves on Saturday, the fourth straight draw of the match.",
+        "The match stands level at 2-2 with ten games to play."
+      ],
+      "utc": "14:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Game four ended in a draw after 34 moves",
+        "The game lasted three hours and 35 minutes",
+        "Gukesh played 9.Qb1, a move not played before at this level",
+        "Sindarov answered with the Petrov Defence",
+        "The game ended by threefold repetition in a queen endgame",
+        "The match stands at 2-2 after four games",
+        "Game five is on Sunday 29 November, Sindarov white",
+        "The match is 14 classical games; the first to 7.5 points wins",
+        "The prize fund is 2.5 million dollars"
+      ],
+      "outlets": [
+        "ChessBase India",
+        "The Guardian",
+        "PTI",
+        "Chess.com"
+      ],
+      "urls": [
+        "https://www.chessbase.in/world-championship-2026-game-4",
+        "https://www.theguardian.com/sport/chess/2025/nov/28/world-chess-championship-gukesh-sindarov-game-4",
+        "https://www.chess.com/news/view/world-championship-2026-game-4"
+      ],
+      "numbers": {
+        "moves": 34,
+        "hours": 3,
+        "minutes": 35,
+        "score_gukesh": 2,
+        "score_sindarov": 2,
+        "games_left": 10,
+        "points_to_win": 7.5,
+        "prize_million": 2.5
+      },
+      "pin": [
+        6.1,
+        46.2
+      ],
+      "region": "Europe",
+      "scene": "chess",
+      "slug": "gukesh-sindarov-game4",
+      "context": "Four draws in four games can look like a stalemate, but this game was not one: a prepared novelty, over 98 percent accuracy from both players, and a draw by repetition only after a queen endgame neither side could force.",
+      "desk_notes": "Four outlets agree on the result, the move count and the score. The desk labels the story CONFIRMED.",
+      "watch_next": "Game five on Sunday, with Sindarov holding white; the first decisive game.",
+      "city": "Geneva",
+      "country": "Chess"
+    },
+    {
+      "n": 12,
+      "tier": "grid",
+      "panel": "NEW ZEALAND",
+      "headline": "NZ seize Test as India slump to 116-6",
+      "summary": [
+        "New Zealand seized control of the second Test in Christchurch on Saturday, bowling India out for 356 and then reducing the tourists to 116 for 6 at stumps on day two.",
+        "India trail by 240 runs with three days left."
+      ],
+      "utc": "05:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "New Zealand made 356 in their first innings at Hagley Oval",
+        "Tom Blundell top-scored with 89 from 211 deliveries",
+        "Akash Deep took 5 wickets for 99 runs",
+        "Jasprit Bumrah bowled 26 overs without a wicket",
+        "India closed on 116 for 6, still 240 runs behind",
+        "Yashasvi Jaiswal was out for a duck off the sixth ball of the innings",
+        "India dropped five catches in the match, including Tom Latham on 29 (he went on to make 59)",
+        "Gurnoor Brar made his Test debut for India",
+        "The series is level at 0-0 after the drawn first Test in Wellington, where India declared on 720 for 9"
+      ],
+      "outlets": [
+        "ESPNcricinfo",
+        "Reuters",
+        "NZ Sport Wire",
+        "BCCI"
+      ],
+      "urls": [
+        "https://www.espncricinfo.com/series/new-zealand-vs-india-2026/2nd-test",
+        "https://www.reuters.com/sports/cricket/new-zealand-india-test-day-2-2025-11-28/",
+        "https://www.bcci.tv/live-scores/2nd-test-nz-india"
+      ],
+      "numbers": {
+        "nz_total": 356,
+        "blundell_runs": 89,
+        "akash_wickets": 5,
+        "akash_runs": 99,
+        "bumrah_wickets": 0,
+        "india_stumps": 116,
+        "india_wickets": 6,
+        "trail": 240,
+        "dropped_catches": 5,
+        "india_first_test": "720/9d"
+      },
+      "pin": [
+        172.6,
+        -43.5
+      ],
+      "region": "Oceania",
+      "scene": "cricket",
+      "slug": "ind-nz-test-day2",
+      "context": "India came into this Test needing a win to keep their World Test Championship hopes alive. A green, two-paced Hagley Oval surface and five dropped catches gave New Zealand the runs that turned a lead into a commanding one.",
+      "desk_notes": "Four outlets agree on the score. The desk labels the story CONFIRMED.",
+      "watch_next": "Day three: whether India avoid the follow-on; the World Test Championship table after the match.",
+      "city": "Christchurch",
+      "country": "New Zealand"
+    },
+    {
+      "n": 13,
+      "tier": "grid",
+      "panel": "AUSTRALIA",
+      "headline": "Australia drop Lyon after thirteen years",
+      "summary": [
+        "Australia's selectors ended Nathan Lyon's thirteen-year run as the country's first-choice Test spinner, leaving him out of the 13-man squad for the home series against New Zealand.",
+        "Uncapped spinner Corey Rocchiccioli earned a maiden call-up."
+      ],
+      "utc": "08:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Nathan Lyon, 39, was left out of the squad for the New Zealand series",
+        "Lyon has 577 Test wickets from 145 matches and has been Australia's first-choice spinner since 2013",
+        "Jack Clayton (Queensland batter) and Corey Rocchiccioli (Western Australia spinner) earned maiden call-ups",
+        "The squad is 13 players; one more will be added after the sixth round of the Sheffield Shield",
+        "Marnus Labuschagne, Beau Webster and Cooper Connolly were left out",
+        "Pat Cummins captains the squad",
+        "The four-Test series starts 9 December in Perth, then Adelaide, Melbourne and Sydney",
+        "Selectors' chair George Bailey said Lyon 'has not quite had the impact we would like with the ball in recent matches'",
+        "Lyon remains in the frame for the India tour early next year"
+      ],
+      "outlets": [
+        "AP News",
+        "Cricbuzz",
+        "cricket.com.au",
+        "Reuters"
+      ],
+      "urls": [
+        "https://apnews.com/article/australia-lyon-dropped-squad-new-zealand",
+        "https://www.cricbuzz.com/cricket-news/australia-squad-new-zealand-lyon-dropped",
+        "https://www.cricket.com.au/news/australia-squad-new-zealand-series-lyon",
+        "https://www.reuters.com/sports/cricket/australia-drop-lyon-2025-11-28/"
+      ],
+      "numbers": {
+        "lyon_wickets": 577,
+        "lyon_tests": 145,
+        "lyon_years": 13,
+        "squad_size": 13,
+        "lyon_age": 39
+      },
+      "pin": [
+        146.6,
+        -38.6
+      ],
+      "region": "Oceania",
+      "scene": "building",
+      "slug": "australia-squad-lyon",
+      "context": "Lyon has been Australia's spinner since 2013, through four Ashes series and two World Test Championship finals, and his 577 wickets put him sixth on the all-time list.",
+      "desk_notes": "Four outlets agree on the squad and the omission. The desk labels the story CONFIRMED.",
+      "watch_next": "The fourteenth squad member; the Perth XI on 9 December; whether Lyon plays domestic cricket to press his case for India.",
+      "city": "Melbourne",
+      "country": "Australia"
+    },
+    {
+      "n": 14,
+      "tier": "brief",
+      "panel": "FALKLANDS",
+      "headline": "Falklands oil: Argentina bid rejected",
+      "summary": [
+        "A court rejected Argentina's bid to block oil and gas exploration off the Falkland Islands.",
+        "A UK-Israeli joint venture is set to start exploring."
+      ],
+      "utc": "04:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Argentina sought to block oil and gas exploration off the Falkland Islands",
+        "The court rejected the bid",
+        "A UK-Israeli joint venture is set to start exploring",
+        "Argentina claims sovereignty over the islands"
+      ],
+      "outlets": [
+        "BBC News"
+      ],
+      "urls": [
+        "https://www.bbc.com/news/articles/falklands-oil-drilling"
+      ],
+      "numbers": {},
+      "region": "South America",
+      "scene": "ship",
+      "slug": "falklands-oil",
+      "context": "Argentina's claim to the islands is long-standing; the exploration dispute is its latest legal front.",
+      "desk_notes": "One outlet, hence REPORTED.",
+      "watch_next": "Whether Argentina appeals; when exploration begins.",
+      "city": "",
+      "country": "Falkland Islands"
+    },
+    {
+      "n": 15,
+      "tier": "brief",
+      "panel": "WWE",
+      "headline": "Wrestler Bronson Reed dies aged 38",
+      "summary": [
+        "Australian wrestler Bronson Reed died aged 38, WWE said.",
+        "He is survived by his pregnant wife Paige and their daughter."
+      ],
+      "utc": "09:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Bronson Reed died aged 38",
+        "WWE announced the death",
+        "He is survived by his pregnant wife Paige and their daughter",
+        "The death followed medical complications after an injury in Saudi Arabia"
+      ],
+      "outlets": [
+        "AP News",
+        "BBC News"
+      ],
+      "urls": [
+        "https://apnews.com/article/bronson-reed-dies-wwe",
+        "https://www.bbc.com/news/articles/bronson-reed-wwe"
+      ],
+      "numbers": {
+        "age": 38
+      },
+      "region": "North America",
+      "scene": "building",
+      "slug": "bronson-reed",
+      "context": "Tributes flooded in from across wrestling for the 38-year-old Australian.",
+      "desk_notes": "Two outlets carried WWE's announcement. The desk labels the story CONFIRMED.",
+      "watch_next": "Tributes and memorials from WWE and fellow wrestlers.",
+      "city": "",
+      "country": "United States (WWE)"
+    },
+    {
+      "n": 16,
+      "tier": "brief",
+      "panel": "SPAIN",
+      "headline": "Spain in reflection day before vote",
+      "summary": [
+        "Spain observed its jornada de reflexion, the campaign-free day before Sunday's snap general election.",
+        "More than 38.6 million people are eligible to vote."
+      ],
+      "utc": "06:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Spain observed its jornada de reflexion on Saturday",
+        "The snap general election is on Sunday 29 November",
+        "More than 38.6 million people are eligible to vote",
+        "Voters will choose 350 deputies and 209 senators"
+      ],
+      "outlets": [
+        "Euronews",
+        "El Constitucional",
+        "247 News Agency"
+      ],
+      "urls": [
+        "https://www.euronews.com/spain-election-reflection-day",
+        "https://www.elconstitucional.es/spain-reflection-day"
+      ],
+      "numbers": {
+        "eligible_million": 38.6,
+        "deputies": 350,
+        "senators": 209
+      },
+      "region": "Europe",
+      "scene": "ballot",
+      "slug": "spain-reflection-day",
+      "context": "The reflection day is a Spanish tradition: no campaigning on the day before the vote. Migration is a central issue in the election.",
+      "desk_notes": "Three outlets carried the day. The desk labels the story CONFIRMED.",
+      "watch_next": "Sunday's result; whether the migrant deaths off the Canaries shape the vote.",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "n": 17,
+      "tier": "brief",
+      "panel": "SPAIN",
+      "headline": "14 dead on migrant boat off Canaries",
+      "summary": [
+        "Fourteen people were found dead on a migrant boat found drifting off the Canary Islands.",
+        "Around ninety people were rescued."
+      ],
+      "utc": "10:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Fourteen people were found dead on a migrant boat",
+        "The boat was found drifting off the Canary Islands",
+        "Around ninety people were rescued",
+        "The boat's port of departure was not established on the day"
+      ],
+      "outlets": [
+        "Reuters",
+        "WION",
+        "Express Tribune",
+        "Firstpost"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/europe/migrant-boat-canary-islands-dead-2025-11-28/",
+        "https://www.wionews.com/world/canary-islands-migrant-boat-dead",
+        "https://www.firstpost.com/world/canary-islands-migrant-boat"
+      ],
+      "numbers": {
+        "dead": 14,
+        "rescued": 90
+      },
+      "region": "Europe",
+      "scene": "ship",
+      "slug": "canary-islands-boat",
+      "context": "The Canary Islands route, from West Africa across the Atlantic, is the deadliest route into Europe. The deaths landed on the day before Spain's snap election, in which migration is a central issue.",
+      "desk_notes": "Four outlets carried the same figures. The desk labels the story CONFIRMED.",
+      "watch_next": "Identification of the dead; the boat's port of departure.",
+      "city": "",
+      "country": "Spain"
+    },
+    {
+      "n": 18,
+      "tier": "brief",
+      "panel": "GREECE",
+      "headline": "Two dead, 41 saved off Crete",
+      "summary": [
+        "Greece's coast guard recovered two dead migrants and rescued 41 people near the island of Gavdos.",
+        "About a thousand people were brought ashore from boats off Crete in a single day."
+      ],
+      "utc": "11:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Two dead migrants were recovered near Gavdos",
+        "41 people were rescued in the same operation",
+        "About a thousand people were brought ashore from boats off Crete in a single day",
+        "More than a dozen separate rescue operations took place"
+      ],
+      "outlets": [
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/europe/greece-migrant-rescue-crete-2025-11-28/"
+      ],
+      "numbers": {
+        "dead": 2,
+        "rescued": 41,
+        "ashore": 1000
+      },
+      "region": "Europe",
+      "scene": "ship",
+      "slug": "greece-rescue",
+      "context": "Gavdos, the small island south of Crete, is where boats from Libya make landfall. Crete has become the front line of the eastern route.",
+      "desk_notes": "One wire, hence REPORTED.",
+      "watch_next": "Whether the dead are identified; whether the boats' origins are established.",
+      "city": "Crete",
+      "country": "Greece"
+    },
+    {
+      "n": 19,
+      "tier": "brief",
+      "panel": "IRAN",
+      "headline": "Iran urges Iraq on trade borders",
+      "summary": [
+        "Iran's security chief told Iraq's visiting national security adviser that Baghdad should not let other countries interfere in cross-border trade.",
+        "The US Treasury had asked Iraq to close all but two border crossings with Iran."
+      ],
+      "utc": "08:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Iran's security chief Mohsen Rezaei met Iraq's visiting national security adviser in Tehran",
+        "Rezaei urged Baghdad not to let other countries interfere in the neighbours' trade",
+        "The US Treasury asked Iraq to close all its border crossings with Iran except two",
+        "The meeting was reported from Iranian state media"
+      ],
+      "outlets": [
+        "Reuters",
+        "Fars News"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/middle-east/iran-iraq-trade-borders-2025-11-28/"
+      ],
+      "numbers": {},
+      "region": "Middle East",
+      "scene": "building",
+      "slug": "iran-iraq-trade",
+      "context": "The request is part of Washington's policy of increasing economic pressure on Tehran. Iraq sits between the two, and its border crossings are the pressure point.",
+      "desk_notes": "The account comes from Iranian state media, cited by Reuters, hence REPORTED.",
+      "watch_next": "Whether Iraq closes the crossings; Tehran's next move on the blockade.",
+      "city": "Tehran",
+      "country": "Iran"
+    },
+    {
+      "n": 20,
+      "tier": "brief",
+      "panel": "YEMEN",
+      "headline": "Armed group boards ship off Yemen",
+      "summary": [
+        "An armed group boarded a cargo ship 64 nautical miles south-west of Balhaf, off Yemen, on Saturday.",
+        "The UK maritime trade body reported the boarding, citing the ship's master."
+      ],
+      "utc": "12:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "An armed group boarded a cargo ship off Yemen",
+        "The boarding took place 64 nautical miles south-west of Balhaf",
+        "The UK maritime trade body reported the boarding",
+        "The report cited the ship's master",
+        "Who the boarders were was not established on the day"
+      ],
+      "outlets": [
+        "Reuters",
+        "UKMTO"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/middle-east/ship-boarded-off-yemen-2025-11-28/"
+      ],
+      "numbers": {
+        "nautical_miles": 64
+      },
+      "region": "Middle East",
+      "scene": "ship",
+      "slug": "yemen-ship-boarding",
+      "context": "The boarding is the day's incident at sea in the wider Hormuz standoff: a blockade enforced at sea, a sanctions campaign enforced through Iraq's borders, and a war of claims in between.",
+      "desk_notes": "The boarding rests on a single report, hence REPORTED.",
+      "watch_next": "Whether the boarders are identified; whether the ship and crew are safe.",
+      "city": "Balhaf",
+      "country": "Yemen"
+    },
+    {
+      "n": 21,
+      "tier": "brief",
+      "panel": "IRAN",
+      "headline": "US rejects Iran's Hormuz claims",
+      "summary": [
+        "US Central Command rejected Tehran's claims that it had retaken seized tankers and hit the carrier USS Abraham Lincoln near Hormuz.",
+        "The rejection was reported on Saturday."
+      ],
+      "utc": "13:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Tehran claimed it had retaken seized tankers",
+        "Tehran claimed it had hit the carrier USS Abraham Lincoln near Hormuz",
+        "US Central Command rejected both claims",
+        "The rejection was reported on Saturday"
+      ],
+      "outlets": [
+        "Reuters",
+        "AP News"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/middle-east/us-rejects-iran-claims-hormuz-2025-11-28/",
+        "https://apnews.com/article/us-iran-hormuz-claims"
+      ],
+      "numbers": {},
+      "region": "Middle East",
+      "scene": "ship",
+      "slug": "hormuz-claims",
+      "context": "The United States has reimposed a blockade on Iranian ports, and Tehran has vowed to confront it. Each side announces a success; the other side denies it; the truth often arrives days later.",
+      "desk_notes": "Two wires carried the rejection. The desk carries the rejection as the news, not as proof that nothing happened.",
+      "watch_next": "Whether either side produces evidence; the next incident at sea.",
+      "city": "Hormuz",
+      "country": "Iran"
+    },
+    {
+      "n": 22,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "India beat China 3-1 in hockey final",
+      "summary": [
+        "India beat China 3-1 in the Women's Asian Champions Trophy final in Bhopal, coming from 1-0 down at half-time.",
+        "It is a record fourth title and a third in a row."
+      ],
+      "utc": "09:30",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "India beat China 3-1 in the Women's Asian Champions Trophy final",
+        "The final was played in Bhopal",
+        "India came from 1-0 down at half-time",
+        "It is a record fourth title and a third in a row",
+        "Deepika scored twice and was top scorer and player of the tournament",
+        "Japan beat Malaysia 5-2 for bronze"
+      ],
+      "outlets": [
+        "Hockey India",
+        "IANS",
+        "myKhel"
+      ],
+      "urls": [
+        "https://www.hockeyindia.org/womens-asian-champions-trophy-final",
+        "https://www.mykhel.com/hockey/india-beat-china-final"
+      ],
+      "numbers": {
+        "india": 3,
+        "china": 1,
+        "titles": 4
+      },
+      "region": "Asia",
+      "scene": "stadium",
+      "slug": "india-hockey-final",
+      "context": "The final was the day's happiest story in India: a home win, a record title, and a third in a row.",
+      "desk_notes": "Three outlets carried the final. The desk labels the story CONFIRMED.",
+      "watch_next": "The next tournament; Deepika's form into the new season.",
+      "city": "Bhopal",
+      "country": "India"
+    },
+    {
+      "n": 23,
+      "tier": "brief",
+      "panel": "IRELAND",
+      "headline": "Ireland thrash Wallabies 38-14",
+      "summary": [
+        "Ireland beat Australia 38-14 at Twickenham, where James Ramm made his Wallabies debut.",
+        "Allan Alaalatoa earned his 100th cap."
+      ],
+      "utc": "07:10",
+      "certainty": "REPORTED",
+      "facts": [
+        "Ireland beat Australia 38-14 at Twickenham",
+        "James Ramm, 28, made his Wallabies debut",
+        "Allan Alaalatoa earned his 100th cap",
+        "Kick-off was Friday 20:10 London time, Saturday 07:10 in Sydney"
+      ],
+      "outlets": [
+        "rugby.com.au"
+      ],
+      "urls": [
+        "https://www.rugby.com.au/news/ireland-wallabies-38-14"
+      ],
+      "numbers": {
+        "ireland": 38,
+        "australia": 14
+      },
+      "region": "Europe",
+      "scene": "stadium",
+      "slug": "wallabies-ireland",
+      "context": "The game kicked off on Friday evening in London and was reported on Saturday in Australia. The desk counts it as a 28 November story on the Australian reporting date and notes the split.",
+      "desk_notes": "One outlet with a Saturday dateline, hence REPORTED.",
+      "watch_next": "The Wallabies' next fixture; whether Ramm keeps his place.",
+      "city": "London",
+      "country": "Ireland"
+    },
+    {
+      "n": 24,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "Tanvi Sharma into Syed Modi final",
+      "summary": [
+        "Tanvi Sharma, 17, came from a game down to beat Unnati Hooda 11-21, 21-10, 21-13 in the Syed Modi semifinal in Lucknow.",
+        "She breaks into the world's top 20 for the first time."
+      ],
+      "utc": "10:30",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Tanvi Sharma beat Unnati Hooda 11-21, 21-10, 21-13",
+        "The semifinal was played in Lucknow",
+        "Tanvi Sharma is 17 years old",
+        "She breaks into the BWF top 20 for the first time",
+        "Treesa Jolly and Gayatri Gopichand also reached the doubles final"
+      ],
+      "outlets": [
+        "The Bridge",
+        "IANS",
+        "myKhel",
+        "RevSportz"
+      ],
+      "urls": [
+        "https://thebridge.in/badminton/syed-modi-tanvi-sharma-final",
+        "https://www.mykhel.com/badminton/syed-modi-semifinal"
+      ],
+      "numbers": {
+        "tanvi_age": 17
+      },
+      "region": "Asia",
+      "scene": "stadium",
+      "slug": "syed-modi-badminton",
+      "context": "An all-Indian semifinal guaranteed an Indian finalist in the women's singles. The teenager's win is the day's other happy Indian sporting story.",
+      "desk_notes": "Four outlets carried the semifinal. The desk labels the story CONFIRMED.",
+      "watch_next": "The final; whether Tanvi Sharma holds her top-20 place.",
+      "city": "Lucknow",
+      "country": "India"
+    },
+    {
+      "n": 25,
+      "tier": "brief",
+      "panel": "SPAIN",
+      "headline": "La Liga: Rayo win, Athletic edge 4-3",
+      "summary": [
+        "Rayo Vallecano won 1-0 at Real Betis, Racing Santander won 3-1 at Levante, and Athletic Club edged Malaga 4-3."
+      ],
+      "utc": "16:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Real Betis 0-1 Rayo Vallecano",
+        "Levante 1-3 Racing Santander",
+        "Malaga 3-4 Athletic Club"
+      ],
+      "outlets": [
+        "LiveScore",
+        "The Football Tube"
+      ],
+      "urls": [
+        "https://www.livescore.com/en/football/spain/laliga/",
+        "https://www.thefootballtube.com/la-liga-results"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "scene": "stadium",
+      "slug": "la-liga-saturday",
+      "context": "A Saturday of away wins in Spain: Rayo and Racing both won on the road, and Athletic survived a seven-goal game at Malaga.",
+      "desk_notes": "Two score services agree on every result. The desk labels the story CONFIRMED.",
+      "watch_next": "Sunday's La Liga fixtures.",
+      "city": "",
+      "country": "Spain"
+    },
+    {
+      "n": 26,
+      "tier": "brief",
+      "panel": "GERMANY",
+      "headline": "Bundesliga: Bayern held, Cologne 5-0",
+      "summary": [
+        "Bayern Munich were held 0-0 in Hamburg, Cologne won 5-0, Paderborn won 8-1, and Mainz won 2-1."
+      ],
+      "utc": "16:30",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Hamburger SV 0-0 Bayern Munich",
+        "Cologne 5-0 Elversberg",
+        "Paderborn 8-1 Schalke",
+        "Mainz 2-1 Union Berlin"
+      ],
+      "outlets": [
+        "LiveScore",
+        "The Football Tube"
+      ],
+      "urls": [
+        "https://www.livescore.com/en/football/germany/bundesliga/",
+        "https://www.thefootballtube.com/bundesliga-results"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "scene": "stadium",
+      "slug": "bundesliga-saturday",
+      "context": "Bayern dropped points in Hamburg while the day's biggest scoreline came at Paderborn, eight goals against Schalke.",
+      "desk_notes": "Two score services agree on every result. The desk labels the story CONFIRMED.",
+      "watch_next": "Sunday's Bundesliga fixtures.",
+      "city": "",
+      "country": "Germany"
+    },
+    {
+      "n": 27,
+      "tier": "brief",
+      "panel": "ITALY",
+      "headline": "Serie A, Ligue 1: Lens win 5-2",
+      "summary": [
+        "Venezia drew 0-0 with Bologna, Frosinone won 3-0, Brest won 1-0, and Lens won 5-2 at Angers."
+      ],
+      "utc": "17:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Venezia 0-0 Bologna",
+        "Frosinone 3-0 Parma",
+        "Brest 1-0 Paris FC",
+        "Angers 2-5 Lens"
+      ],
+      "outlets": [
+        "LiveScore",
+        "The Football Tube"
+      ],
+      "urls": [
+        "https://www.livescore.com/en/football/italy/serie-a/",
+        "https://www.thefootballtube.com/serie-a-ligue-1-results"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "scene": "stadium",
+      "slug": "serie-a-ligue-1",
+      "context": "A quiet Saturday in Italy and France, except at Angers, where Lens scored five.",
+      "desk_notes": "Two score services agree on every result. The desk labels the story CONFIRMED.",
+      "watch_next": "Sunday's fixtures in both leagues.",
+      "city": "",
+      "country": "Italy"
+    },
+    {
+      "n": 28,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "Karthigai Deepam lit in Madurai",
+      "summary": [
+        "The lamps of Karthigai Deepam were lit in Madurai on Saturday."
+      ],
+      "utc": "05:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "The lamps of Karthigai Deepam were lit in Madurai",
+        "The festival fell on Saturday 28 November"
+      ],
+      "outlets": [
+        "RealFeed"
+      ],
+      "urls": [
+        "https://realfeed.in/karthigai-deepam-madurai"
+      ],
+      "numbers": {},
+      "region": "Asia",
+      "scene": "festival",
+      "slug": "karthigai-deepam",
+      "context": "Karthigai Deepam is the festival of lamps, marked across Tamil Nadu. The desk carries it because the day's page should record what people celebrated, not only what they voted on.",
+      "desk_notes": "One local wire, hence REPORTED.",
+      "watch_next": "The festival's close; the coming week's temple calendar.",
+      "city": "Madurai",
+      "country": "India"
+    },
+    {
+      "n": 29,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "UP opens special voter drive",
+      "summary": [
+        "Uttar Pradesh opened a special voter enrolment drive on Saturday, running through the weekend."
+      ],
+      "utc": "06:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Uttar Pradesh opened a special voter enrolment drive",
+        "The drive runs on Saturday and Sunday"
+      ],
+      "outlets": [
+        "RealFeed"
+      ],
+      "urls": [
+        "https://realfeed.in/up-voter-enrolment-drive"
+      ],
+      "numbers": {},
+      "region": "Asia",
+      "scene": "ballot",
+      "slug": "up-voter-drive",
+      "context": "The drive is the administrative side of the election season: before the votes, the rolls.",
+      "desk_notes": "One local wire, hence REPORTED.",
+      "watch_next": "The enrolment figures when the drive closes.",
+      "city": "",
+      "country": "India"
+    },
+    {
+      "n": 30,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "INDIA bloc meets in Delhi at 11:30",
+      "summary": [
+        "Opposition INDIA bloc leaders met in Delhi at 11:30 on Saturday to coordinate their stand on delimitation."
+      ],
+      "utc": "03:30",
+      "certainty": "REPORTED",
+      "facts": [
+        "Opposition INDIA bloc leaders met in Delhi",
+        "The meeting was at 11:30 on Saturday",
+        "The meeting was to coordinate the bloc's stand on delimitation"
+      ],
+      "outlets": [
+        "PTI"
+      ],
+      "urls": [
+        "https://www.ptinews.com/india-bloc-delhi-meeting-delimitation"
+      ],
+      "numbers": {
+        "time": "11:30"
+      },
+      "region": "Asia",
+      "scene": "building",
+      "slug": "india-bloc-delhi",
+      "context": "Delimitation — the redrawing of constituency boundaries — is the opposition's shared concern this week, and the bloc met to agree a common line before parliament sits.",
+      "desk_notes": "PTI's schedule note carried the meeting. One source, hence REPORTED.",
+      "watch_next": "The bloc's agreed stand; the parliament session.",
+      "city": "Delhi",
+      "country": "India"
+    },
+    {
+      "n": 31,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "Kerala assembly to sit from 30 Nov",
+      "summary": [
+        "The Kerala assembly will sit from 30 November to 10 December, with nine bills listed including one on private universities."
+      ],
+      "utc": "07:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "The Kerala assembly will sit from 30 November to 10 December",
+        "Nine bills are listed",
+        "One of the bills concerns private universities"
+      ],
+      "outlets": [
+        "Metro Malayalam"
+      ],
+      "urls": [
+        "https://metromalayalam.com/kerala-assembly-session"
+      ],
+      "numbers": {
+        "bills": 9
+      },
+      "region": "Asia",
+      "scene": "building",
+      "slug": "kerala-assembly",
+      "context": "The session's private universities bill is the one to watch: it has been contested for years, and this session is its next test.",
+      "desk_notes": "One local wire, hence REPORTED.",
+      "watch_next": "Whether the private universities bill passes.",
+      "city": "Thiruvananthapuram",
+      "country": "India"
+    },
+    {
+      "n": 32,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "25 freed from bonded labour",
+      "summary": [
+        "Twenty-five workers, among them nine children, were freed from bonded labour in Hanumakonda."
+      ],
+      "utc": "08:30",
+      "certainty": "REPORTED",
+      "facts": [
+        "Twenty-five workers were freed from bonded labour",
+        "Nine of the freed workers were children",
+        "The rescue took place in Hanumakonda"
+      ],
+      "outlets": [
+        "Tech Word News"
+      ],
+      "urls": [
+        "https://techwordnews.com/hanumakonda-bonded-labour-rescue"
+      ],
+      "numbers": {
+        "freed": 25,
+        "children": 9
+      },
+      "region": "Asia",
+      "scene": "building",
+      "slug": "hanumakonda-rescue",
+      "context": "Bonded labour persists in parts of India despite the law against it. The rescue is the day's quietest story of freedom.",
+      "desk_notes": "One local wire, hence REPORTED.",
+      "watch_next": "Whether the employers face charges; rehabilitation of the freed workers.",
+      "city": "Hanumakonda",
+      "country": "India"
+    },
+    {
+      "n": 33,
+      "tier": "brief",
+      "panel": "INDIA",
+      "headline": "Whale song recorded off Lakshadweep",
+      "summary": [
+        "Kochi oceanographer Divya Panicker recorded pygmy blue whale song off Lakshadweep.",
+        "She was named to the TIME100 Next India list."
+      ],
+      "utc": "09:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Divya Panicker recorded pygmy blue whale song off Lakshadweep",
+        "Panicker is an oceanographer based in Kochi",
+        "She was named to the TIME100 Next India list"
+      ],
+      "outlets": [
+        "Metro Malayalam"
+      ],
+      "urls": [
+        "https://metromalayalam.com/whale-song-kochi-panicker"
+      ],
+      "numbers": {},
+      "region": "Asia",
+      "scene": "ship",
+      "slug": "whale-song-kochi",
+      "context": "The recording is a first for the waters off Lakshadweep, and the TIME100 Next listing puts a working oceanographer on a list usually filled by film stars and politicians.",
+      "desk_notes": "One local wire, hence REPORTED.",
+      "watch_next": "The publication of the recordings; Panicker's next survey.",
+      "city": "Kochi",
+      "country": "India"
+    },
+    {
+      "n": 34,
+      "tier": "brief",
+      "panel": "TAIWAN",
+      "headline": "Taiwan backs nuclear in referendum",
+      "summary": [
+        "Taiwan's referendum on nuclear energy passed with 7,434,677 yes votes against 4,557,768 no.",
+        "Every polling station reported."
+      ],
+      "utc": "10:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "The referendum asked whether the government should use nuclear energy and abolish the nuclear-free homeland policy",
+        "7,434,677 voted yes and 4,557,768 voted no",
+        "The referendum cleared both legal thresholds",
+        "Every polling station reported"
+      ],
+      "outlets": [
+        "Central Election Commission",
+        "CNA"
+      ],
+      "urls": [
+        "https://www.cec.gov.tw/referendum-2026",
+        "https://focustaiwan.tw/politics/202511280007"
+      ],
+      "numbers": {
+        "yes_votes": 7434677,
+        "no_votes": 4557768
+      },
+      "region": "Asia",
+      "scene": "ballot",
+      "slug": "taiwan-referendum",
+      "context": "The referendum result is a direct instruction to the government to rewrite energy policy, and a reversal of the nuclear-free policy that has shaped Taiwan's energy debate for a decade.",
+      "desk_notes": "The electoral commission and CNA carried the count. The desk labels the story CONFIRMED.",
+      "watch_next": "Whether the government implements the referendum result; the 2028 elections.",
+      "city": "Taipei",
+      "country": "Taiwan"
+    },
+    {
+      "n": 35,
+      "tier": "brief",
+      "panel": "AUSTRALIA",
+      "headline": "One Nation tipped for Kalkallo seat",
+      "summary": [
+        "One Nation was projected to win its first Victorian lower-house seat, with Troy Steans tipped to unseat Labor cabinet minister Ros Spence in Kalkallo.",
+        "The projection rested on 23.5 percent of the vote counted."
+      ],
+      "utc": "11:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "One Nation was projected to win its first Victorian lower-house seat",
+        "Troy Steans was tipped to unseat Labor cabinet minister Ros Spence in Kalkallo",
+        "The projection rested on 23.5 percent of the vote counted",
+        "The seat was not declared when the edition closed"
+      ],
+      "outlets": [
+        "ABC News"
+      ],
+      "urls": [
+        "https://www.abc.net.au/news/2025-11-28/victorian-election-kalkallo-one-nation"
+      ],
+      "numbers": {
+        "counted_percent": 23.5
+      },
+      "region": "Oceania",
+      "scene": "ballot",
+      "slug": "one-nation-kalkallo",
+      "context": "The projection was later revised to a lead, but the seat was not declared when the edition closed. The page says projected, not won.",
+      "desk_notes": "The ABC's count carried the projection. One outlet, hence REPORTED.",
+      "watch_next": "The final declaration in Kalkallo; whether One Nation wins more lower-house seats.",
+      "city": "Kalkallo",
+      "country": "Australia"
+    }
+  ]
+}
