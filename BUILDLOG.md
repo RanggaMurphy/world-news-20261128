@@ -157,11 +157,38 @@ Findings:
 
 ## Commit and push
 
-- (Recorded after the score gate below.)
+- Commit `cec9f94b33936f032055e0723989d754637db569` ("The World in
+  One Day: Saturday 28 November 2026"), on top of the beacon root
+  `ed0d15a` and the LICENSE commit `43bb2e0`. 41 files changed,
+  6,944 insertions. Pushed to GitHub
+  RanggaMurphy/world-news-20261128, branch main, 29 November 2026.
+- The beacon root commits were never rewritten.
 
 ## Score gate
 
-- (Recorded after the test bundle runs.)
+- TEST bundle built with the kit CLI (TEST bundle only, no submit):
+  `--harness Muse --harness-version 1.3 --provider meta --model
+  muse-spark-1.3 --effort default --mcp none`, session file plus
+  prompt.txt (prompt-origin other, via scheduler.cron), redactions
+  for "Rangga Murphy", "bebekanjing094@gmail.com" and
+  "Ranggamurphy8@gmail.com".
+- Kit check result: **thinking_reproduces 99.9% — 5,692 authored of
+  5,695 counted lines (0 copied, 0 pasted, 0 read, 3 absent)**.
+  Gate target 99.70% passed. The entrypoint main.py has 39 authored
+  lines; thinking_revised passes (render.py from 8 write/edit
+  messages, main.py from 3).
+- thinking_priced FAILS on the test bundle for a known structural
+  reason: this is a subagent session, and Muse writes a subagent's
+  usage rows only once its run completes, so 0 usage rows were
+  attached. The kit's own fix is for the top-level agent to run the
+  muse.db SELECT with its own agent_id and each subagent's after
+  the subagent finishes, and to re-bundle with --muse-usage before
+  submitting. The gate reads only thinking_reproduces, so the gate
+  passes.
+- thinking_fresh is a SKIP note, not a rejection: the anchor line
+  appears in the bundled session as a system message, not as a
+  tool result, so no credited lines count as fresh. The entry is
+  not rejected and its reward, if it places, is paid as any other.
 
 ## Inventory
 
