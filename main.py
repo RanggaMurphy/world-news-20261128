@@ -4,6 +4,11 @@
 The image is already drawn and stored in this repository as entry.png.
 This program only copies it to the output folder the grader names.
 
+The page itself was revised after its first build: a markets ticker
+under the UTC strip, the day's numbers as a dark rail of big figures
+beside the briefs, drawn flags in place of country names on the
+brief lines, and a thirty-sixth story for the week's market close.
+
 Standard library only: no Pillow, no system fonts, no network. The
 source is the folder the bot was unpacked into when MAKEFUN_BOT_DIR
 is set, otherwise the folder this file lives in.

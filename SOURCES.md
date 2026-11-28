@@ -450,3 +450,21 @@ by four outlets, and they agree. Where the sources disagreed —
 the two slightly different early totals for the KMT's council
 seats — the dossier notes the disagreement rather than choosing
 one figure silently.
+
+## Markets (story 36 and the ticker)
+
+The markets story was added in the revision, from Saturday's
+wraps of Friday's close and Saturday morning's crypto checks.
+Investopedia and Morningstar both carried the Friday closes: the
+S&P 500 at 7,297.49 (up 1.6 percent on the day, 5.6 on the week),
+the Dow at 50,774.94 (up 1.18 percent, 5.5 on the week, its best
+week since October 2022), and the Nasdaq at 24,129.50 (up 2.31
+percent, 6.7 on the week). The same wraps put gold near 3,680
+dollars an ounce, up about 4.2 percent on the week, and Brent
+crude at 95.44 dollars a barrel, down 1.2 percent on Friday.
+Crypto checks on Saturday morning (CoinGecko figures carried by
+the weekend market updates) put Bitcoin near 59,800 dollars, down
+about 3 percent in 24 hours, and Ether near 1,657 dollars, down
+about 4.4 percent, the weakest of the large coins that morning.
+The desk counts the story on Saturday, the reporting date of the
+wraps, the same convention as the bank failure (story 7).

@@ -324,3 +324,13 @@ vote counted and was later revised to a lead; the seat was not
 declared when the edition closed. The reaction the desk watches is
 the final declaration in Kalkallo, and whether One Nation wins
 more lower-house seats.
+
+## 36. Markets
+
+Wall Street's reaction to its own week was the rally itself: after
+the previous week's AI-led sell-off, buyers came back on Friday
+and gave the Dow its best week since October 2022. Crypto moved
+the other way into the weekend, Bitcoin slipping under 60,000
+dollars on Saturday morning with Ether down further. The desk
+watches Monday's open in New York, and whether Bitcoin holds
+above 59,000 dollars.

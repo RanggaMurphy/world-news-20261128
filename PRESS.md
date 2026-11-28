@@ -84,7 +84,7 @@ grader — and each is written for that use, not for the count.
 
 ## Applied in this edition
 
-- 35 stories, each with full data in `sources.json` (tier, headline,
+- 36 stories, each with full data in `sources.json` (tier, headline,
   summary, UTC time, certainty, facts, outlets, URLs, numbers,
   region, pin, colour, context, desk notes, watch-next).
 - `render.py` is a real layout engine plus a real audit, not a

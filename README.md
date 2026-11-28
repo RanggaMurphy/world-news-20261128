@@ -6,7 +6,7 @@ built for the make.fun daily news-image contest (`news-image-20261128`).
 ## What this is
 
 A single 1024x1024 newspaper front page, drawn entirely by `render.py`
-from the dated stories in `sources.json`. It carries 35 stories in three
+from the dated stories in `sources.json`. It carries 36 stories in three
 tiers:
 
 - **3 features** (numbers 1-3): the Gaza clinic strike, the Victorian
@@ -17,8 +17,8 @@ tiers:
   Kamchatka quake, the Libyan warship claim, Saturday's Premier League,
   game four of the world chess championship, the Christchurch Test, and
   Australia's Test squad announcement.
-- **22 briefs** (numbers 14-35): one line each, with the country name in
-  its own colour and the brief number in red.
+- **23 briefs** (numbers 14-36): one line each, with a small drawn flag
+  for the country and the brief number in red.
 
 Around the stories the page carries the audit furniture a picture
 editor needs: a region strip with counts per region, a UTC timeline of
@@ -35,7 +35,7 @@ certainty labels.
 | `main.py` | The graded entry point. Standard library only: it copies `entry.png` to `MAKEFUN_OUTPUT_DIR`. |
 | `render.py` | The program that draws the image from `sources.json`, with a layout audit and a `--report` mode. |
 | `verify.py` | An independent checker (no shared code with `render.py`) that re-checks the entry against the contract. |
-| `sources.json` | All 35 stories: tier, headline, summary, UTC time, certainty, facts, outlets, source URLs, numbers, region, pin coordinates, country colour. |
+| `sources.json` | All 36 stories: tier, headline, summary, UTC time, certainty, facts, outlets, source URLs, numbers, region, pin coordinates, country colour. |
 | `README.md` | This file. |
 | `SOURCES.md` | The full research record: every story, its outlets, and the stories excluded by the DATE CHECK. |
 | `DESIGN.md` | The layout specification: geometry, palette, typography, and the fitting rules. |

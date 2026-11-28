@@ -8,7 +8,7 @@ the standard library plus Pillow for reading the PNG.
 Checks:
   1. entry.png exists, is a PNG, is 1024x1024, is at most 1 MiB.
   2. main.py imports standard-library modules only.
-  3. sources.json holds 35 stories in tiers 3/10/22, numbered 1-35.
+  3. sources.json holds 36 stories in tiers 3/10/23, numbered 1-36.
   4. Region counts in sources.json sum to the story count.
   5. All 13 pins fall inside the map frame used by render.py.
   6. Every story carries a certainty label and at least one outlet.
@@ -30,7 +30,7 @@ STDLIB_OK = {"os", "shutil", "sys", "json", "hashlib", "argparse", "math"}
 
 # Map frame, same numbers as render.py (re-stated here on purpose so
 # this checker does not depend on the program it checks).
-MAP_X0, MAP_Y0, MAP_X1, MAP_Y1 = 14, 624, 600, 770
+MAP_X0, MAP_Y0, MAP_X1, MAP_Y1 = 14, 624, 600, 748
 MAP_LON0, MAP_LON1 = -170.0, 190.0
 MAP_LAT0, MAP_LAT1 = -56.0, 84.0
 
@@ -94,8 +94,8 @@ def check_sources(problems):
         problems.append("sources.json unreadable: %s" % exc)
         return None
     stories = data.get("stories", [])
-    if len(stories) != 35:
-        problems.append("sources.json holds %d stories, want 35" % len(stories))
+    if len(stories) != 36:
+        problems.append("sources.json holds %d stories, want 36" % len(stories))
     tiers = {}
     for s in stories:
         tiers[s.get("tier")] = tiers.get(s.get("tier"), 0) + 1
@@ -103,11 +103,11 @@ def check_sources(problems):
         problems.append("features %s, want 3" % tiers.get("feature"))
     if tiers.get("grid") != 10:
         problems.append("grid items %s, want 10" % tiers.get("grid"))
-    if tiers.get("brief") != 22:
-        problems.append("briefs %s, want 22" % tiers.get("brief"))
+    if tiers.get("brief") != 23:
+        problems.append("briefs %s, want 23" % tiers.get("brief"))
     nums = sorted(s.get("n") for s in stories)
-    if nums != list(range(1, 36)):
-        problems.append("story numbers are not 1..35")
+    if nums != list(range(1, 37)):
+        problems.append("story numbers are not 1..36")
     regions = data.get("edition", {}).get("regions", {})
     if sum(regions.values()) != len(stories):
         problems.append("region counts sum %d, want %d"
@@ -176,7 +176,7 @@ def main():
         for p in problems:
             print("  - %s" % p)
         return 1
-    print("VERIFY OK: 35 stories (3 features, 10 grid, 22 briefs), "
+    print("VERIFY OK: 36 stories (3 features, 10 grid, 23 briefs), "
           "13 pins, entry.png 1024x1024, main.py stdlib-only, LICENSE MIT.")
     return 0
 

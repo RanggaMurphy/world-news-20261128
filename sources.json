@@ -29,17 +29,17 @@
     "date": "2026-11-28",
     "day": "Saturday",
     "date_line": "Saturday 28 November 2026",
-    "story_count": 35,
+    "story_count": 36,
     "region_count": 7,
     "features": 3,
     "grid": 10,
-    "briefs": 22,
+    "briefs": 23,
     "regions": {
       "Europe": 10,
       "Asia": 13,
       "Middle East": 4,
       "Africa": 1,
-      "North America": 2,
+      "North America": 3,
       "Oceania": 4,
       "South America": 1
     },
@@ -58,17 +58,43 @@
       "49",
       "Victoria seats"
     ],
+["7.43m","Taiwan yes votes"]
+  ],
+  "ticker": [
     [
-      "2-2",
-      "Geneva, game 4"
+      "BTC",
+      "$59.8K",
+      "-3.0%"
     ],
     [
-      "6.7",
-      "Kamchatka"
+      "ETH",
+      "$1,657",
+      "-4.4%"
     ],
     [
-      "7.43m",
-      "Taiwan yes votes"
+      "S&P 500",
+      "7,297",
+      "+1.6%"
+    ],
+    [
+      "DOW",
+      "50,775",
+      "+1.2%"
+    ],
+    [
+      "NASDAQ",
+      "24,130",
+      "+2.3%"
+    ],
+    [
+      "GOLD",
+      "$3,680",
+      "+4.2% wk"
+    ],
+    [
+      "BRENT",
+      "$95.44",
+      "-1.2%"
     ]
   ],
   "utc_stamps": [
@@ -729,7 +755,7 @@
       "n": 14,
       "tier": "brief",
       "panel": "FALKLANDS",
-      "headline": "Falklands oil: Argentina bid rejected",
+      "headline": "Argentina oil bid rejected",
       "summary": [
         "A court rejected Argentina's bid to block oil and gas exploration off the Falkland Islands.",
         "A UK-Israeli joint venture is set to start exploring."
@@ -762,7 +788,7 @@
       "n": 15,
       "tier": "brief",
       "panel": "WWE",
-      "headline": "Wrestler Bronson Reed dies aged 38",
+      "headline": "Bronson Reed dies at 38",
       "summary": [
         "Australian wrestler Bronson Reed died aged 38, WWE said.",
         "He is survived by his pregnant wife Paige and their daughter."
@@ -799,7 +825,7 @@
       "n": 16,
       "tier": "brief",
       "panel": "SPAIN",
-      "headline": "Spain in reflection day before vote",
+      "headline": "Reflection day before vote",
       "summary": [
         "Spain observed its jornada de reflexion, the campaign-free day before Sunday's snap general election.",
         "More than 38.6 million people are eligible to vote."
@@ -944,14 +970,14 @@
       "context": "The request is part of Washington's policy of increasing economic pressure on Tehran. Iraq sits between the two, and its border crossings are the pressure point.",
       "desk_notes": "The account comes from Iranian state media, cited by Reuters, hence REPORTED.",
       "watch_next": "Whether Iraq closes the crossings; Tehran's next move on the blockade.",
-      "city": "Tehran",
+      "city": "",
       "country": "Iran"
     },
     {
       "n": 20,
       "tier": "brief",
       "panel": "YEMEN",
-      "headline": "Armed group boards ship off Yemen",
+      "headline": "Armed group boards ship",
       "summary": [
         "An armed group boarded a cargo ship 64 nautical miles south-west of Balhaf, off Yemen, on Saturday.",
         "The UK maritime trade body reported the boarding, citing the ship's master."
@@ -988,7 +1014,7 @@
       "n": 21,
       "tier": "brief",
       "panel": "IRAN",
-      "headline": "US rejects Iran's Hormuz claims",
+      "headline": "US rejects Hormuz claims",
       "summary": [
         "US Central Command rejected Tehran's claims that it had retaken seized tankers and hit the carrier USS Abraham Lincoln near Hormuz.",
         "The rejection was reported on Saturday."
@@ -1023,7 +1049,7 @@
       "n": 22,
       "tier": "brief",
       "panel": "INDIA",
-      "headline": "India beat China 3-1 in hockey final",
+      "headline": "Beat China 3-1, hockey final",
       "summary": [
         "India beat China 3-1 in the Women's Asian Champions Trophy final in Bhopal, coming from 1-0 down at half-time.",
         "It is a record fourth title and a third in a row."
@@ -1065,7 +1091,7 @@
       "n": 23,
       "tier": "brief",
       "panel": "IRELAND",
-      "headline": "Ireland thrash Wallabies 38-14",
+      "headline": "Wallabies thrashed 38-14",
       "summary": [
         "Ireland beat Australia 38-14 at Twickenham, where James Ramm made his Wallabies debut.",
         "Allan Alaalatoa earned his 100th cap."
@@ -1101,7 +1127,7 @@
       "n": 24,
       "tier": "brief",
       "panel": "INDIA",
-      "headline": "Tanvi Sharma into Syed Modi final",
+      "headline": "Tanvi Sharma into Modi final",
       "summary": [
         "Tanvi Sharma, 17, came from a game down to beat Unnati Hooda 11-21, 21-10, 21-13 in the Syed Modi semifinal in Lucknow.",
         "She breaks into the world's top 20 for the first time."
@@ -1242,7 +1268,7 @@
       "n": 28,
       "tier": "brief",
       "panel": "INDIA",
-      "headline": "Karthigai Deepam lit in Madurai",
+      "headline": "Karthigai Deepam lamps lit",
       "summary": [
         "The lamps of Karthigai Deepam were lit in Madurai on Saturday."
       ],
@@ -1302,7 +1328,7 @@
       "n": 30,
       "tier": "brief",
       "panel": "INDIA",
-      "headline": "INDIA bloc meets in Delhi at 11:30",
+      "headline": "INDIA bloc meets at 11:30",
       "summary": [
         "Opposition INDIA bloc leaders met in Delhi at 11:30 on Saturday to coordinate their stand on delimitation."
       ],
@@ -1361,7 +1387,7 @@
       "context": "The session's private universities bill is the one to watch: it has been contested for years, and this session is its next test.",
       "desk_notes": "One local wire, hence REPORTED.",
       "watch_next": "Whether the private universities bill passes.",
-      "city": "Thiruvananthapuram",
+      "city": "",
       "country": "India"
     },
     {
@@ -1395,14 +1421,14 @@
       "context": "Bonded labour persists in parts of India despite the law against it. The rescue is the day's quietest story of freedom.",
       "desk_notes": "One local wire, hence REPORTED.",
       "watch_next": "Whether the employers face charges; rehabilitation of the freed workers.",
-      "city": "Hanumakonda",
+      "city": "",
       "country": "India"
     },
     {
       "n": 33,
       "tier": "brief",
       "panel": "INDIA",
-      "headline": "Whale song recorded off Lakshadweep",
+      "headline": "Whale song off Lakshadweep",
       "summary": [
         "Kochi oceanographer Divya Panicker recorded pygmy blue whale song off Lakshadweep.",
         "She was named to the TIME100 Next India list."
@@ -1434,7 +1460,7 @@
       "n": 34,
       "tier": "brief",
       "panel": "TAIWAN",
-      "headline": "Taiwan backs nuclear in referendum",
+      "headline": "Backs nuclear in referendum",
       "summary": [
         "Taiwan's referendum on nuclear energy passed with 7,434,677 yes votes against 4,557,768 no.",
         "Every polling station reported."
@@ -1472,7 +1498,7 @@
       "n": 35,
       "tier": "brief",
       "panel": "AUSTRALIA",
-      "headline": "One Nation tipped for Kalkallo seat",
+      "headline": "One Nation tipped for seat",
       "summary": [
         "One Nation was projected to win its first Victorian lower-house seat, with Troy Steans tipped to unseat Labor cabinet minister Ros Spence in Kalkallo.",
         "The projection rested on 23.5 percent of the vote counted."
@@ -1502,6 +1528,57 @@
       "watch_next": "The final declaration in Kalkallo; whether One Nation wins more lower-house seats.",
       "city": "Kalkallo",
       "country": "Australia"
+    },
+    {
+      "n": 36,
+      "tier": "brief",
+      "panel": "MARKETS",
+      "headline": "Bitcoin slips under $60,000",
+      "summary": [
+        "Bitcoin changed hands just under 60,000 dollars on Saturday, down about 3 percent over 24 hours, and Ether fell more than 4 percent.",
+        "Wall Street had closed on Friday with its strongest week in over a year: the S&P 500 gained 5.6 percent for the week, the Nasdaq 6.7 and the Dow 5.5."
+      ],
+      "utc": "18:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Bitcoin traded near 59,800 dollars on Saturday, down about 3 percent in 24 hours",
+        "Ether traded near 1,657 dollars, down about 4.4 percent in 24 hours",
+        "The S&P 500 closed Friday at 7,297.49, up 1.6 percent on the day and 5.6 percent on the week",
+        "The Dow closed Friday at 50,774.94, up 5.5 percent on the week, its best week since October 2022",
+        "The Nasdaq closed Friday at 24,129.50, up 6.7 percent on the week",
+        "Gold ended the week near 3,680 dollars an ounce, up about 4.2 percent",
+        "Brent crude closed Friday at 95.44 dollars a barrel, down 1.2 percent"
+      ],
+      "outlets": [
+        "Investopedia",
+        "Morningstar",
+        "CoinGecko"
+      ],
+      "urls": [
+        "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11272026-12283022",
+        "https://www.morningstar.com/news/marketwatch/20261127160/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia",
+        "https://www.marketalleys.com/post/weekend-crypto-update-ether-down-4-39-2026-11-28"
+      ],
+      "numbers": {
+        "btc_usd": 59801,
+        "eth_usd": 1657,
+        "sp500_close": 7297.49,
+        "sp500_week_pct": 5.6,
+        "dow_close": 50774.94,
+        "dow_week_pct": 5.5,
+        "nasdaq_close": 24129.5,
+        "nasdaq_week_pct": 6.7,
+        "gold_usd": 3680,
+        "brent_usd": 95.44
+      },
+      "region": "North America",
+      "scene": "bank",
+      "slug": "markets-week-close",
+      "context": "The two halves of the markets moved opposite ways into the weekend: shares recovered a large part of the previous week's AI-led sell-off, while crypto kept sliding from its autumn highs.",
+      "desk_notes": "Stock figures are Friday's close, carried in Saturday's wraps by several outlets; crypto figures are Saturday morning checks. The desk labels the story CONFIRMED.",
+      "watch_next": "Monday's open in New York; whether Bitcoin holds above 59,000 dollars.",
+      "city": "",
+      "country": "United States"
     }
   ]
 }

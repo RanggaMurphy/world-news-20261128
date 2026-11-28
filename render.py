@@ -467,7 +467,7 @@ def draw_scene(img, d, kind, x0, y0, x1, y1):
 
 
 # ------------------------------------------------------------------- the map
-MAP_X0, MAP_Y0, MAP_X1, MAP_Y1 = 14, 624, 600, 770
+MAP_X0, MAP_Y0, MAP_X1, MAP_Y1 = 14, 624, 600, 748
 MAP_LON0, MAP_LON1 = -170.0, 190.0
 MAP_LAT0, MAP_LAT1 = -56.0, 84.0
 
@@ -510,8 +510,8 @@ def draw_legend(d, x0, y0, x1, stories, colors):
     """
     f_head = font(SANS, 11)
     f_num = font(SANS_B, 12)
-    f_cty = font(SANS_B, 12)
-    f_city = font(SANS, 12)
+    f_cty = font(SANS_B, 11)
+    f_city = font(SANS, 10)
     head = "Pins are numbered to match stories 1-13"
     d.text((x0, y0), head, font=f_head, fill=SOFT)
     d.line([(x0, y0 + 18), (x1, y0 + 18)], fill=STRIP_LINE, width=1)
@@ -531,7 +531,9 @@ def draw_legend(d, x0, y0, x1, stories, colors):
         d.text((nx, ey), country, font=f_cty, fill=hex_rgb(colors[s["country"]]))
         cx = nx + text_w(d, country, f_cty) + 5
         if s.get("city"):
-            d.text((cx, ey), s["city"], font=f_city, fill=INK)
+            city = shorten_to_width(d, s["city"], f_city,
+                                    ex + col_w - cx - 2)
+            d.text((cx, ey), city, font=f_city, fill=INK)
 
 
 # ------------------------------------------------------------------- sections
@@ -608,21 +610,60 @@ def section_utc_strip(d, stamps):
     d.line([(14, 188), (W - 14, 188)], fill=STRIP_LINE, width=1)
 
 
-def section_numbers_strip(d, numbers):
-    y0 = 190
-    f_lab = font(SANS_B, 11)
-    f_big = font(SANS_B, 13)
-    f_val = font(SANS, 11)
-    d.text((14, y0), "THE DAY IN NUMBERS", font=f_lab, fill=INK)
-    x = 14 + text_w(d, "THE DAY IN NUMBERS", f_lab) + 14
-    for big, what in numbers:
-        d.text((x, y0 - 1), big, font=f_big, fill=RED)
-        x += text_w(d, big, f_big) + 5
-        d.text((x, y0), what, font=f_val, fill=SOFT)
-        x += text_w(d, what, f_val) + 14
+def section_ticker(d, items):
+    """A market ticker band under the UTC strip, running-text style.
+
+    A static page cannot scroll, so the ticker is drawn the way a
+    frozen television ticker looks: a dark navy band, a gold MARKETS
+    tag, then each instrument in white with its move in green or
+    red, separated by dots, in one line across the page. Stock moves
+    are Friday's session; crypto moves are the last 24 hours.
+    """
+    y0, y1 = 190, 212
+    navy = (18, 38, 74)
+    pale = (244, 208, 106)
+    up = (126, 224, 140)
+    down = (255, 128, 128)
+    d.rectangle([0, y0, W, y1], fill=navy)
+    f_lab = font(SANS_B, 12)
+    f_val = font(SANS_B, 10)
+    d.text((14, y0 + 5), "MARKETS", font=f_lab, fill=pale)
+    x = 14 + text_w(d, "MARKETS", f_lab) + 14
+    for name, price, move in items:
+        head = "%s %s" % (name, price)
+        d.text((x, y0 + 6), head, font=f_val, fill=WHITE)
+        x += text_w(d, head, f_val) + 5
+        d.text((x, y0 + 6), move, font=f_val,
+               fill=up if move.startswith("+") else down)
+        x += text_w(d, move, f_val) + 10
         if x < W - 14:
-            d.text((x - 8, y0), "·", font=f_val, fill=GREY)
-    d.line([(0, 212), (W, 212)], fill=BLACK, width=2)
+            d.text((x - 8, y0 + 6), "·", font=f_val, fill=pale)
+    d.line([(0, 213), (W, 213)], fill=BLACK, width=2)
+
+
+def section_numbers_panel(d, numbers):
+    """THE DAY IN NUMBERS as a dark rail on the right of the briefs.
+
+    Modelled on a market board: a deep navy panel, the title in
+    white, and each figure stacked as one big pale-gold number with
+    its caption in small pale type underneath, so the figures stay
+    readable at a glance and at small sizes.
+    """
+    x0, y0, x1, y1 = 700, 752, W - 14, 956
+    navy = (18, 38, 74)
+    pale = (244, 208, 106)
+    mist = (198, 210, 228)
+    d.rectangle([x0, y0, x1, y1], fill=navy, outline=PANEL_LINE)
+    f_head = font(SANS_B, 13)
+    f_big = font(SERIF_B, 21)
+    f_cap = font(SANS, 10)
+    d.text((x0 + 12, y0 + 9), "THE DAY IN NUMBERS", font=f_head, fill=WHITE)
+    d.line([(x0 + 12, y0 + 30), (x1 - 12, y0 + 30)], fill=pale, width=1)
+    y = y0 + 40
+    for big, what in numbers:
+        d.text((x0 + 12, y), big, font=f_big, fill=pale)
+        d.text((x0 + 12, y + 24), what, font=f_cap, fill=mist)
+        y += 40
 
 
 def section_features(img, d, features):
@@ -705,27 +746,95 @@ def section_map(d, stories, colors):
     draw_legend(d, 612, 630, 1010, stories, colors)
 
 
+def draw_flag(d, x, y, country):
+    """A small drawn flag for a brief line, 24x15, bands and marks only.
+
+    The flags are simplified vector drawings in the same spirit as
+    the page's scenes: flat bands in the flag's own order, plus one
+    simple mark where a flag needs one (a sun, a cross, a canton).
+    """
+    w, h = 24, 15
+    key = country.replace(" (WWE)", "")
+
+    def band_h(bands):
+        n = len(bands)
+        for i, c in enumerate(bands):
+            d.rectangle([x, y + i * h // n, x + w, y + (i + 1) * h // n],
+                        fill=c)
+
+    def band_v(bands):
+        n = len(bands)
+        for i, c in enumerate(bands):
+            d.rectangle([x + i * w // n, y, x + (i + 1) * w // n, y + h],
+                        fill=c)
+
+    if key == "Spain":
+        band_h([(198, 11, 30), (255, 196, 0), (255, 196, 0), (198, 11, 30)])
+    elif key == "Germany":
+        band_h([(0, 0, 0), (221, 0, 0), (255, 206, 0)])
+    elif key == "Italy":
+        band_v([(0, 140, 69), (255, 255, 255), (205, 33, 42)])
+    elif key == "Ireland":
+        band_v([(22, 155, 98), (255, 255, 255), (255, 136, 62)])
+    elif key == "Greece":
+        band_h([(13, 94, 175), (255, 255, 255), (13, 94, 175),
+                (255, 255, 255), (13, 94, 175)])
+        d.rectangle([x, y, x + 9, y + 9], fill=(13, 94, 175))
+        d.line([(x + 4, y), (x + 4, y + 9)], fill=WHITE, width=2)
+        d.line([(x, y + 4), (x + 9, y + 4)], fill=WHITE, width=2)
+    elif key == "India":
+        band_h([(255, 153, 51), (255, 255, 255), (19, 136, 8)])
+        d.ellipse([x + 10, y + 5, x + 14, y + 9], outline=(0, 0, 128),
+                  width=1)
+    elif key == "Iran":
+        band_h([(35, 159, 64), (255, 255, 255), (218, 0, 0)])
+        d.polygon([(x + 12, y + 5), (x + 14, y + 7), (x + 12, y + 9),
+                   (x + 10, y + 7)], fill=(218, 0, 0))
+    elif key == "Yemen":
+        band_h([(206, 17, 38), (255, 255, 255), (0, 0, 0)])
+    elif key == "Taiwan":
+        d.rectangle([x, y, x + w, y + h], fill=(254, 0, 0))
+        d.rectangle([x, y, x + 12, y + 8], fill=(0, 0, 149))
+        d.ellipse([x + 4, y + 2, x + 8, y + 6], fill=WHITE)
+    elif key == "Australia":
+        d.rectangle([x, y, x + w, y + h], fill=(0, 43, 127))
+        for sx, sy in ((4, 10), (16, 4), (19, 9), (13, 12)):
+            d.ellipse([x + sx, y + sy, x + sx + 2, y + sy + 2], fill=WHITE)
+    elif key == "United States":
+        band_h([(191, 10, 48), (255, 255, 255), (191, 10, 48),
+                (255, 255, 255), (191, 10, 48), (255, 255, 255),
+                (191, 10, 48)])
+        d.rectangle([x, y, x + 11, y + 8], fill=(10, 49, 97))
+    elif key == "Falkland Islands":
+        d.rectangle([x, y, x + w, y + h], fill=(90, 160, 220))
+        d.line([(x + 2, y + 10), (x + 8, y + 7), (x + 14, y + 10),
+                (x + 20, y + 7)], fill=WHITE, width=1)
+        d.ellipse([x + 17, y + 2, x + 21, y + 6], fill=(255, 210, 60))
+    else:
+        d.rectangle([x, y, x + w, y + h], fill=(180, 180, 180))
+    d.rectangle([x, y, x + w - 1, y + h - 1], outline=PANEL_LINE)
+
+
 def section_briefs(d, briefs, colors):
-    y0 = 774
+    y0 = 752
     f_head = font(SANS_B, 13)
     d.text((14, y0), "ALSO ON SATURDAY 28 NOVEMBER", font=f_head, fill=INK)
-    d.line([(14, y0 + 16), (W - 14, y0 + 16)], fill=PANEL_LINE, width=1)
-    f_num = font(SANS_B, 12)
-    f_cty = font(SANS_B, 12)
-    f_txt = font(SANS, 12)
-    col_w = 492
+    d.line([(14, y0 + 16), (688, y0 + 16)], fill=PANEL_LINE, width=1)
+    f_num = font(SANS_B, 13)
+    f_txt = font(SANS, 13)
+    col_w = 334
     row_h = 15
+    half = (len(briefs) + 1) // 2
     for i, s in enumerate(briefs):
-        col = 0 if i < 11 else 1
-        row = i if i < 11 else i - 11
+        col = 0 if i < half else 1
+        row = i if i < half else i - half
         x0 = 14 + col * (col_w + 8)
         y = y0 + 18 + row * row_h
         num = str(s["n"])
         d.text((x0, y), num, font=f_num, fill=RED)
         x = x0 + text_w(d, num, f_num) + 5
-        country = s["country"].upper()
-        d.text((x, y), country, font=f_cty, fill=hex_rgb(colors[s["country"]]))
-        x += text_w(d, country, f_cty) + 5
+        draw_flag(d, x, y + 1, s["country"])
+        x += 30
         rest = s["headline"]
         if s.get("city"):
             rest = s["city"] + " — " + rest
@@ -770,11 +879,12 @@ def render_page(data, stories):
     section_top_headlines(d, features)
     section_region_strip(d, edition["regions"])
     section_utc_strip(d, data["utc_stamps"])
-    section_numbers_strip(d, data["numbers_strip"])
+    section_ticker(d, data.get("ticker", []))
     section_features(img, d, features)
     section_grid(img, d, grid)
     section_map(d, stories, colors)
     section_briefs(d, briefs, colors)
+    section_numbers_panel(d, data["numbers_strip"])
     section_footer(d)
     return img
 
@@ -837,22 +947,21 @@ def audit_layout(data, stories):
         if len(lines) > 2:
             findings.append(("FAIL", "grid %d headline needs %d lines"
                              % (s["n"], len(lines))))
-    # Brief lines must fit one line in their column at 12pt.
-    f_num = font(SANS_B, 12)
-    f_cty = font(SANS_B, 12)
-    f_txt = font(SANS, 12)
+    # Brief lines must fit one line in their column at 13pt, with a
+    # drawn flag where the country name used to stand.
+    f_num = font(SANS_B, 13)
+    f_txt = font(SANS, 13)
     for s in stories:
         if s["tier"] != "brief":
             continue
-        w = text_w(d, str(s["n"]), f_num) + 5
-        w += text_w(d, s["country"].upper(), f_cty) + 5
+        w = text_w(d, str(s["n"]), f_num) + 5 + 30
         rest = s["headline"]
         if s.get("city"):
             rest = s["city"] + " — " + rest
         w += text_w(d, rest, f_txt)
-        if w > 492:
+        if w > 334:
             findings.append(("WARN", "brief %d overflows by %d px before trim"
-                             % (s["n"], w - 492)))
+                             % (s["n"], w - 334)))
     # Every pin must land inside the map frame.
     for s in pins:
         x, y = project(s["pin"][0], s["pin"][1])
@@ -921,6 +1030,7 @@ def report_text(data, stories, findings, out_path, digest):
         "%s %d" % kv for kv in sorted(data["edition"]["regions"].items())))
     lines.append("utc stamps: %d" % len(data["utc_stamps"]))
     lines.append("number items: %d" % len(data["numbers_strip"]))
+    lines.append("ticker items: %d" % len(data.get("ticker", [])))
     lines.append("pins: %d (stories 1-13)" % sum(1 for s in stories if "pin" in s))
     lines.append("output: %s" % out_path)
     lines.append("sha256: %s" % digest)

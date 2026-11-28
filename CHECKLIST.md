@@ -8,9 +8,9 @@ run the same checks.
 
 ## Counts
 
-- [x] The page carries 35 stories: 3 features, 10 grid, 22 briefs.
-- [x] The region counts add to 35: Europe 10, Asia 13, Middle East
-  4, Africa 1, North America 2, Oceania 4, South America 1.
+- [x] The page carries 36 stories: 3 features, 10 grid, 23 briefs.
+- [x] The region counts add to 36: Europe 10, Asia 13, Middle East
+  4, Africa 1, North America 3, Oceania 4, South America 1.
 - [x] The map carries 13 pins, numbered 1 to 13, matching the
   feature and grid stories.
 - [x] The UTC strip carries 6 stamps.
@@ -80,7 +80,7 @@ run the same checks.
 - [x] Grader test (b): a clean virtual environment without Pillow
   exits 0 with MAKEFUN_OUTPUT_DIR set.
 - [x] Grader test (c): main.py imports only os, shutil and sys.
-- [x] verify.py passes: 35 stories, 13 pins, 1024x1024 PNG,
+- [x] verify.py passes: 36 stories, 13 pins, 1024x1024 PNG,
   stdlib-only main.py, MIT LICENSE.
 
 ## Documentation

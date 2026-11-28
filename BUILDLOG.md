@@ -217,3 +217,34 @@ Findings:
 Total: 6,906 lines across the repository. Estimated unique
 non-empty authored lines: 5,063 (99.685% at a 16-line
 non-authored cost).
+
+## Revision — 29 November 2026, early morning (WIB)
+
+- The owner reviewed the built page and ordered four changes
+  before anything is submitted: the day's numbers as a dark board
+  of big figures on the right, the market prices as a running-text
+  ticker, drawn flags instead of country names on the brief lines,
+  and a markets story so the prices are news, not decoration.
+- A thirty-sixth story was added (brief, North America): Bitcoin
+  under 60,000 dollars on Saturday morning, and Wall Street's best
+  week in over a year at Friday's close. The region counts and
+  every document that states them were updated to match; North
+  America goes from two stories to three.
+- `render.py` (now 1,095 lines): the horizontal numbers strip is
+  gone. A navy MARKETS ticker runs under the UTC strip with seven
+  instruments, and THE DAY IN NUMBERS is a dark navy rail beside
+  the briefs, four big pale-gold figures with small captions. The
+  briefs carry drawn flags (24x15, flat bands and one simple mark
+  per flag) and 13pt type in narrower columns; ten brief headlines
+  were shortened at the source so no line needs trimming. The map
+  frame now ends at y 748 to give the briefs their room, and the
+  pin legend's country and city type is a step smaller, so
+  Manchester and Christchurch fit their column in full.
+- `sources.json` (now 1,584 lines) gained the ticker table and
+  story 36 with full data; `verify.py` restates the new map frame
+  and the new counts (36 stories, 23 briefs) and passes;
+  `main.py` (57 lines) notes the revision in its docstring.
+- Revised entry.png sha256
+  0fd3cbf1643b08c128cd14d27245ba68e9c54095a023bb972ef07d72a0514563,
+  deterministic across repeated renders, 36 stories, layout audit
+  clean with no overflow warnings.

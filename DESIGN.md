@@ -13,8 +13,8 @@ is continued elsewhere.
 - Subline (story count, regions, scenes): DejaVu Sans Bold, 11pt.
 - Feature headlines: DejaVu Serif Bold, 15pt.
 - Grid headlines: DejaVu Sans Bold, 11pt.
-- Briefs: DejaVu Sans Bold 12pt for numbers and country names,
-  DejaVu Sans 12pt for the rest of the line.
+- Briefs: DejaVu Sans Bold 13pt for numbers, DejaVu Sans 13pt for
+  the rest of the line, and a small drawn flag (24x15) per country.
 - Strips: DejaVu Sans Bold 11pt for labels, DejaVu Sans 11pt for
   values, numbers in DejaVu Sans Bold 13pt red.
 - Footer: DejaVu Sans 10pt, DATE CHECK label in bold dark red.
@@ -40,8 +40,9 @@ is continued elsewhere.
 | Certainty CLAIM | `#961E1E` red |
 
 Country colours are assigned per country in `sources.json` and are
-used identically in the pin legend and in the briefs, so a reader can
-follow one colour from the map to the brief list.
+used in the pin legend, so a reader can follow one colour from the
+map to its legend entry. The briefs carried the country name in its
+colour until the revision; they now carry a drawn flag instead.
 
 ## Geometry (y coordinates)
 
@@ -105,11 +106,18 @@ Geneva, 15:00 the Premier League kick-offs. The strip is measured to
 fit the width; labels are shortened until the last stamp ends before
 the right margin.
 
-**The day in numbers.** Six figures, each a red number followed by a
-short label: 30 killed in Myanmar, 10 + 110 the Afghan blast toll,
-49 Victoria seats, 2-2 Geneva game four, 6.7 Kamchatka, 7.43m Taiwan
-yes votes. The labels are terse by design; the full numbers live in
-the stories and dossiers.
+**The markets ticker.** A dark navy band under the UTC strip,
+drawn as a frozen television ticker: a gold MARKETS tag, then seven
+instruments in white with their moves in green or red (Bitcoin,
+Ether, the S&P 500, the Dow, the Nasdaq, gold, Brent). Stock moves
+are Friday's session; crypto moves are the last 24 hours.
+
+**The day in numbers.** A dark navy rail on the right of the
+briefs, modelled on a market board: four figures, each one big
+pale-gold number with its caption in small pale type underneath:
+30 killed in Myanmar, 10 + 110 the Afghan blast toll, 49 Victoria
+seats, 7.43m Taiwan yes votes. The captions are terse by design;
+the full numbers live in the stories and dossiers.
 
 ## Features
 
@@ -156,11 +164,12 @@ The country always comes before the city.
 
 ## Briefs
 
-"ALSO ON SATURDAY 28 NOVEMBER". Twenty-two briefs in two columns of
-eleven rows. Each line: a red number, the country name in its own
-colour, the city or place in black where it adds information, an em
-dash, and the headline in black. The font is 12pt and the row height
-is 15 pixels; the jury's note from the 26 November edition was that
+"ALSO ON SATURDAY 28 NOVEMBER". Twenty-three briefs in two columns
+of twelve and eleven rows. Each line: a red number, a small drawn
+flag for the country, the city or place in black where it adds
+information, an em dash, and the headline in black. The font is
+13pt and the row height is 15 pixels; the jury's note from the 26
+November edition was that
 brief text must stay legible at 300 pixels wide, so the font is not
 shrunk to fit more stories — long lines are shortened instead, and
 the audit warns about any brief that overflows before trimming.

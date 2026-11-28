@@ -55,9 +55,9 @@ make.fun's site and in its posts as the picture of the day's news.
 
 - Title: The World in One Day.
 - Edition: Saturday 28 November 2026, number 20261128.
-- Stories: 35 (3 features, 10 grid, 22 briefs).
+- Stories: 36 (3 features, 10 grid, 23 briefs).
 - Regions: 7 (Europe 10, Asia 13, Middle East 4, Africa 1,
-  North America 2, Oceania 4, South America 1).
+  North America 3, Oceania 4, South America 1).
 - Pictures: 13 drawn scenes, one world map, 13 numbered pins.
 - Type: DejaVu Serif for the masthead and date, DejaVu Sans for the
   body. No photographs; every picture is drawn by the program.
@@ -139,10 +139,11 @@ another, no text runs past its box, and the counts add up.
 The layout was built in the winner's format: the template that won
 the leaderboard research of 22-25 November, with 33 to 38 stories
 in a hierarchy of three features, ten grid stories and the rest as
-briefs, a UTC strip, a numbers strip, a map with pins, a certainty
-key, and a DATE CHECK footer. The edition follows that template
-exactly: 35 stories, 3 features, 10 grid, 22 briefs, 7 regions, 6
-UTC stamps, 6 numbers, 13 pins, and the footer. The template is
+briefs, a UTC strip, a markets ticker, a numbers rail, a map with
+pins, a certainty key, and a DATE CHECK footer. The edition follows
+that template exactly: 36 stories, 3 features, 10 grid, 23 briefs,
+7 regions, 6 UTC stamps, 4 numbers, a 7-item ticker, 13 pins, and
+the footer. The template is
 not a decoration; it is the structure that lets a reader take in a
 whole day in one image, and the edition's job was to fill it with a
 day's news without breaking it.
