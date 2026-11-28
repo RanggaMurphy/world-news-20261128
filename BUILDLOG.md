@@ -248,3 +248,9 @@ non-authored cost).
   0fd3cbf1643b08c128cd14d27245ba68e9c54095a023bb972ef07d72a0514563,
   deterministic across repeated renders, 36 stories, layout audit
   clean with no overflow warnings.
+- Gate test on the revision commit, with the build and revision
+  sessions bundled together: every local check passes, and
+  thinking_reproduces counts 5,937 of 5,942 lines (99.9%: 5,937
+  authored, 0 copied, 0 pasted, 0 read, 5 absent). The bundle
+  carries the scheduled build prompt as its run record and the
+  usage rows of both sessions.
