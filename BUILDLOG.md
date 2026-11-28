@@ -245,9 +245,13 @@ non-authored cost).
   and the new counts (36 stories, 23 briefs) and passes;
   `main.py` (57 lines) notes the revision in its docstring.
 - Revised entry.png sha256
-  0fd3cbf1643b08c128cd14d27245ba68e9c54095a023bb972ef07d72a0514563,
+  30af680f2774ffa520a1971f9609cdf4de8ae61d96cfb113f6e072a0097e8af4,
   deterministic across repeated renders, 36 stories, layout audit
   clean with no overflow warnings.
+- Owner's catch after review: the pin legend's last row (pins 7
+  and 13) sat four pixels under the numbers rail's top edge and
+  was painted over. The legend now starts four pixels higher with
+  a tighter row pitch, and its last row clears the rail in full.
 - Gate test on the revision commit, with the build and revision
   sessions bundled together: every local check passes, and
   thinking_reproduces counts 5,937 of 5,942 lines (99.9%: 5,937

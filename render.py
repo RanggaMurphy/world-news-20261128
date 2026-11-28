@@ -523,7 +523,7 @@ def draw_legend(d, x0, y0, x1, stories, colors):
         col = 0 if i < rows else 1
         row = i if i < rows else i - rows
         ex = x0 + col * col_w
-        ey = y0 + 24 + row * 15
+        ey = y0 + 22 + row * 14
         num = str(s["n"])
         d.text((ex, ey), num, font=f_num, fill=RED)
         nx = ex + text_w(d, num, f_num) + 5
@@ -743,7 +743,7 @@ def section_map(d, stories, colors):
     d.text((14, 610), "WHERE IT HAPPENED", font=f_head, fill=INK)
     d.line([(14, 622), (W - 14, 622)], fill=PANEL_LINE, width=1)
     draw_map(d, stories, colors)
-    draw_legend(d, 612, 630, 1010, stories, colors)
+    draw_legend(d, 612, 626, 1010, stories, colors)
 
 
 def draw_flag(d, x, y, country):
